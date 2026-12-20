@@ -1,0 +1,53 @@
+{
+  "name": "alertadata",
+  "version": "0.1.0",
+  "description": "Official Alertadata client: live public tenders and building permits sample, daily dataset summary and CSV export. Zero dependencies.",
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.js"
+    }
+  },
+  "bin": {
+    "alertadata": "bin/alertadata.js"
+  },
+  "files": [
+    "index.js",
+    "index.mjs",
+    "index.d.ts",
+    "bin",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "public tenders",
+    "procurement",
+    "building permits",
+    "open data",
+    "dataset",
+    "alertadata",
+    "csv"
+  ],
+  "author": "Alertadata <soporte@alertadata.com>",
+  "license": "MIT",
+  "homepage": "https://alertadata.com/?ref=npm",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alertadata/alertadata-js.git"
+  },
+  "bugs": {
+    "email": "soporte@alertadata.com",
+    "url": "https://github.com/alertadata/alertadata-js/issues"
+  }
+}
