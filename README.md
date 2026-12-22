@@ -1,5 +1,8 @@
 # alertadata (JavaScript)
 
+> **Alertadata** — Direct-from-source public tenders, employer job postings, building permits, company records & official economic calendar: **53 unique products** (**44** live APIs on Apify · **31** daily CSV/JSON packages on Gumroad · **1,575,507** daily indexed records).
+> **[Website](https://alertadata.com/?ref=github)** · **[Datasets](https://alertadata.com/datasets?ref=github)** · **[AI Agents & MCP](https://alertadata.com/agents?ref=github)** · Support: `soporte@alertadata.com`
+
 Official, zero-dependency Node.js client for [Alertadata](https://alertadata.com/?ref=npm): direct-from-source public tenders, building permits, company records, job postings and economic calendar datasets.
 
 ## Install
