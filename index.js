@@ -5,7 +5,7 @@ function isEmpty(v) { return v === null || v === undefined || EMPTY.has(String(v
 async function getJson(path, fetchImpl) {
   const f = fetchImpl || globalThis.fetch;
   if (typeof f !== "function") throw new Error("alertadata needs Node 18+ (native fetch)");
-  const res = await f(BASE + path, { headers: { accept: "application/json", "user-agent": "alertadata-js/0.1.0" } });
+  const res = await f(BASE + path, { headers: { accept: "application/json", "user-agent": "alertadata-js/0.1.1" } });
   if (!res.ok) throw new Error("Alertadata request failed: HTTP " + res.status + " " + path);
   return res.json();
 }

@@ -1,6 +1,6 @@
 {
   "name": "alertadata",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official Alertadata client: live public tenders and building permits sample, daily dataset summary and CSV export. Zero dependencies.",
   "main": "index.js",
   "module": "index.mjs",
